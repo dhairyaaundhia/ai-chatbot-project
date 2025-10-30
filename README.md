@@ -1,4 +1,4 @@
-# Pandora AI Chatbot
+# DRN AI Chatbot
 
 A web-based chatbot with voice and text capabilities using Google Gemini AI and Murf AI for high-quality text-to-speech.
 
